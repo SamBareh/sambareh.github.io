@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meghalaya Collection</title>
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#111;
+color:white;
+text-align:center;
+}
+header{
+background:#0a7d3b;
+padding:20px;
+}
+h1{
+margin:0;
+}
+.hero{
+padding:50px 20px;
+}
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:red;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+}
+footer{
+margin-top:50px;
+padding:15px;
+background:#222;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Meghalaya Collection</h1>
+<p>Welcome to our Official Website</p>
+</header>
+
+<div class="hero">
+<h2>Latest News • Football • Meghalaya • YouTube</h2>
+<p>Subscribe to our YouTube channel for the latest videos.</p>
+
+<a class="btn" href="https://youtube.com/@meghalayacollectionmc" target="_blank">
+Subscribe on YouTube
+</a>
+</div>
+
+<footer>
+© 2026 Meghalaya Collection. All Rights Reserved.
+</footer>
+
+</body>
+</html>
